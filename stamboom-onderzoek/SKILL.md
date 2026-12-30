@@ -70,7 +70,7 @@ Na het eerste resultaat toont `python3 <skillmap>/scripts/werklijst.py` welke ta
 
 Werk binnen een tak van jong naar oud: elke generatie bouwt op de vorige. Zet elke vondst meteen in de boom met de link naar de bron.
 
-"Niets gevonden" is geen bewijs dat er niets is. Zoek eerst nog eens op achternaam, plaats, periode en soort akte, zonder voornaam. Noteer wat je al zocht (`zoek.py log`).
+"Niets gevonden" is geen bewijs dat er niets is. Zoek eerst nog eens op achternaam, plaats, periode en soort akte, zonder voornaam, en daarna zonder plaats: veel Gelderse akten van vóór 1812 staan in de index op "Arnhem". Noteer wat je al zocht (`zoek.py log`).
 
 Een index is niet de akte. Op de scan staan vaak ook beroep, adres, getuigen, handtekeningen of een kanttekening. Lees de scan bij elke zwakke schakel en bij elk verhaal, en zeg erbij of je de scan las of alleen de index of tekstherkenning. Oud handschrift lees je soms verkeerd: geef twijfel aan.
 

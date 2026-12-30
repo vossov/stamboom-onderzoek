@@ -61,7 +61,7 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 
 ## Valkuilen
 
-- **Plaats van het archief is niet de plaats van de gebeurtenis.** Gelderse doopboeken staan soms op "Arnhem"; de echte plaats staat in de opmerking bij de gebeurtenis.
+- **Plaats van het archief is niet de plaats van de gebeurtenis.** Veel Gelderse doop-, trouw- en begraafakten van vóór 1812 staan in de zoekindex op "Arnhem", waar het archief staat. Zoeken met de naam van het dorp mist die: in de praktijk gaf een dorp geen enkele treffer, terwijl er zonder plaats wel akten uit dat dorp bleken te zijn. Zoek in Gelderland dus zonder `--plaats` (of ook op Arnhem), lees de echte plaats in de opmerking bij de gebeurtenis of in de bronverwijzing, en zoek een eerder "niet gevonden" zo opnieuw.
 - **Doopdatum is geen geboortedatum.** Schrijf dan "ged.".
 - **Spelling wisselt** (ij/y, c/k, ck/k, v/f) en vóór 1811 zijn er vaak patroniemen in plaats van achternamen. `zoek.py paren` gebruikt jokers.
 - **Een naam die klopt is nog geen bewijs.** Controleer leeftijd, plaats en de namen van ouders of partner. Zoek actief naar een tweede kandidaat.

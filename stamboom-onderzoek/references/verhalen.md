@@ -26,7 +26,9 @@ Eigen familiefoto's zijn het mooist; vraag daar eerst om. Archieffoto's laten me
 
 Reken elk oud bedrag om, in de verhalen én bij de persoon: gulden, daalder, stuiver, franc, mark en andere munten. Eén vergeten bedrag valt de lezer meteen op. `boom.py maak` waarschuwt voor een bedrag zonder omrekening in dezelfde zin; loop die lijst leeg.
 
-- Reken alleen met een bron: het CBS (rekenmachine "Prijzen toen en nu" en lange prijsreeksen, terug tot 1800) of de reeksen van het IISG voor oudere jaren.
+- Gebruik voor alle bedragen dezelfde twee bronnen: vanaf 1824 de prijscijfers van het CBS, daarvoor de prijsreeks van het IISG, "Reconstructing the CPI Netherlands" (vanaf 1450, doi.org/10.34894/6XKTMN). Geen reken- of hobbysites zonder verantwoording.
+- De IISG-gegevens staan op DataverseNL, dat automatisch ophalen weigert. Vraag de gebruiker ze zelf te downloaden en mee te sturen, en ga er niet omheen. In `cpi-netherlands2021.xls`, blad `series`, geeft de kolom "1 guilder in year X is worth in Euro in 2021" de waarde in 2021; vermenigvuldig die nog met de prijsstijging van 2021 tot nu volgens het CBS.
+- Noem de gebruikte reeks bij de bronnen. Rond 1825 tot 1850 komt de IISG-reeks duidelijk lager uit dan die van het CBS, dus vergelijk geen bedragen die elk uit een andere reeks komen zonder dat te zeggen.
 - Schrijf de eerste keer "qua koopkracht nu ongeveer € …", daarna "nu ongeveer"; rond af op twee cijfers en houd "per jaar" of "per dag" erbij.
 - Andere munt (francs in de Franse tijd, mark in Duitsland): eerst naar guldens met de koers van toen, met een bron, dan naar nu.
 - Een rij bedragen (belastingklassen, een boedel): één omrekening in de zin zelf is genoeg.
