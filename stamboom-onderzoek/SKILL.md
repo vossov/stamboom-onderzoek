@@ -64,6 +64,8 @@ Lees `references/bronnen.md` voor waar je zoekt en welke valkuilen er zijn.
 
 Kijk eerst welke middelen je hebt. `scripts/zoek.py` en `scripts/toon.py` werken alleen als de omgeving de archiefsites mag bereiken. Wordt dat geweigerd, probeer dan niet via een andere opdracht alsnog, maar gebruik je webzoek- en leestools, of de browser van de gebruiker als die gekoppeld is. Kan dat ook niet, vraag de gebruiker dan of hij webzoeken aanzet, of geef hem gerichte zoekopdrachten en laat hem de uitkomst terugsturen.
 
+**Ga diep.** Vraagt de gebruiker om verder of dieper te zoeken of zelfstandig door te werken, en altijd na het eerste resultaat: lees `references/diepte.md` en volg het. Daarin staat wanneer een tak echt doorzocht is en wat je zonder te vragen doet.
+
 Werk binnen een tak van jong naar oud: elke generatie bouwt op de vorige. Zet elke vondst meteen in de boom met de link naar de bron.
 
 "Niets gevonden" is geen bewijs dat er niets is. Zoek eerst nog eens op achternaam, plaats, periode en soort akte, zonder voornaam. Noteer wat je al zocht (`zoek.py log`).
@@ -109,11 +111,11 @@ Titel en de namen van de takken stel je in `data/config.json` in: `{"titel": "..
 
 ## 6. Bewaren en verdergaan
 
-De werkmap kan verdwijnen als het gesprek lang stilligt. Geef daarom na elke grote ronde een zip van de werkmap mee (zonder `cache/` en `oud/`), en zeg dat hij die in een nieuw gesprek kan toevoegen. Houd in `<werkmap>/voortgang.md` bij: wat klaar is, wat twijfelachtig is, welke sites niet lukten en wat de gebruiker zelf moet doen. Lees dat eerst als je verdergaat.
+De werkmap kan verdwijnen als het gesprek lang stilligt. Geef daarom na elke grote ronde een zip van de werkmap mee (zonder `cache/` en `oud/`), en zeg dat hij die in een nieuw gesprek kan toevoegen. Houd `<werkmap>/voortgang.md` bij (`start.py` zet het klaar): de grenzen en wensen van de gebruiker, de dekking per tak, wat klaar en wat twijfelachtig is, welke sites niet lukten en wat de gebruiker zelf moet doen. Lees dat vóór elke ronde, ook midden in een lang gesprek: een samenvatting van het gesprek bewaart niet alles.
 
 ## 7. Houd het levend
 
-Sluit elke ronde af met drie dingen, kort:
+Heeft de gebruiker gevraagd om door te werken, werk dan door en houd dit voor het eind. Sluit anders elke ronde af met drie dingen, kort:
 
 1. **Wat erbij kwam**, concreet: aantal voorouders, verste jaartal, de mooiste vondst. Vertel die vondst als verhaaltje, niet als lijstje.
 2. **Wat jij nu kunt doen**: één of twee voorstellen die bij de vondsten passen (kranten rond een huwelijk, een oorlogsverleden, de andere kant van de familie, een emigrant volgen, een verhaal voor een verjaardag).

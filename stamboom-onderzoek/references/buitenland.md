@@ -17,5 +17,8 @@ Rijksarchief, zoeksysteem AGATHA: gratis account, dat de gebruiker zelf maakt. H
 
 Laat belangrijke vondsten in Ottomaans, oud Grieks of oud Duits schrift nakijken door iemand die het kan lezen.
 
+## Rusland, VS en oorlogsgraven
+Wie in het Russische rijk werkte of handelde: de Erik-Amburger-Datenbank (buitenlanders in Rusland). Overleden in de VS: overlijdensaktes per staat, soms online bij het staatsarchief. Gesneuveld in Duitse dienst: Volksbund.
+
 ## Overig
 Emigranten: passagierslijsten en het archief van het doelland. Nederlands-Indië: zie `bronnen.md`. Let op de openbaarheidstermijnen van elk land.

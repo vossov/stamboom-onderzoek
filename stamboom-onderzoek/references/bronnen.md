@@ -4,7 +4,7 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 
 ## Volgorde
 
-1. **Open Archieven** (openarchieven.nl, ook als JSON via api.openarch.nl) en **WieWasWie**: index op akten. Begin hier.
+1. **Open Archieven** (openarchieven.nl, ook als JSON via api.openarch.nl): index op akten. Begin hier. **WieWasWie** vult aan; die opent de gebruiker zelf.
 2. **Regionale en stadsarchieven**: scans, gezinskaarten en bevolkingsregisters met adressen en beroepen.
 3. **Delpher** (kranten): overlijdens- en huwelijksadvertenties, ongelukken, faillissementen, verenigingen. Zoek op achternaam plus plaats in een paar weken rond de gebeurtenis.
 4. **Militieregisters**: lengte, uiterlijk, beroep van jonge mannen.
@@ -33,14 +33,22 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 | VOC | index opvarenden, Nationaal Archief |
 | Razzia Rotterdam 1944 | oorlogsbronnen.nl, NIOD archief 258 |
 | Bombardement Rotterdam 1940 | voorouder.nl |
-| Kerkelijke kring | digibron.nl |
+| Kerkelijke kring | digibron.nl, oude kerkbladen en gedenkboekjes |
+| Kranten die niet op Delpher staan | krantenbank van het regionale of stadsarchief, courant.nu-sites |
+| Boeken en tijdschriften | Delpher (los van de kranten), tijdschrift en boekenreeks van de historische vereniging |
+| Vak en werkgever | poorterboeken, gildeboeken, personeelsregisters (bijvoorbeeld spoorwegen) |
+| Dwangarbeid 1940–1945 | Nationaal Archief, collectie Arbeidsinzet (index nt00475), Arolsen |
+| Bombardement of luchtaanval | studiegroepluchtoorlog.nl, logboeken van de RAF (National Archives in Kew, AIR 27), rapporten van politie en luchtbescherming (regionaal archief), vooronderzoeken naar explosieven (noemen datum en plek van aanvallen) |
+| Zeevaart en marine | NIMH, indexen op opvarenden |
+| Herkomst van een achternaam | Nederlandse Familienamenbank (de gebruiker opent die); vaak blijft het gissen |
 | Oorlogsslachtoffer | Oorlogsgravenstichting, gemeentelijke monumenten, Arolsen Archives (vraagt akkoord met voorwaarden: eerst vragen) |
 | Nederlands-Indië | indischekamparchieven.nl, Nationaal Archief, Indische kranten in Delpher |
 | Militair | Nationaal Archief (stamboeken), NIMH |
 | Overleden 1939–1994 | persoonskaart bij het CBG (betaald: de gebruiker vraagt hem zelf aan) |
 | Duitsland, België | Matricula, Rijksarchief België, Archion (betaald) |
 | Emigratie | passagierslijsten en het nationale archief van het doelland |
-| Overig | FamilySearch (zie hieronder), online-begraafplaatsen.nl, Geneanet |
+| Verdwenen pagina | een webarchief (alleen voor pagina's die weg zijn, niet om een weigering te omzeilen) |
+| Overig | FamilySearch (zie hieronder), online-begraafplaatsen.nl, Geneanet, Europeana (beeld) |
 
 ## Nalatenschap (memorie van successie)
 
@@ -70,7 +78,7 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 ## Sites die de gebruiker zelf moet openen
 
 - **FamilySearch**: veel gescande doopboeken, gratis account. De voorwaarden verbieden software die er gegevens verzamelt zonder schriftelijke toestemming. Laat de gebruiker de pagina openen en een schermfoto sturen; geef hem filmnummer, beeldnummer en wat hij zoekt.
-- **WieWasWie, Geni, Wikitree, Bundesarchiv, sommige regionale archieven** (eind 2026 onder meer BHIC, SALHA, Het Utrechts Archief en het Gelders Archief) weren geautomatiseerd bezoek of vragen om een mens-controle.
+- **WieWasWie, Geni, Wikitree, Bundesarchiv, dbnl.org, HisKi, de Familienamenbank, sommige regionale archieven** (eind 2026 onder meer BHIC, SALHA, Het Utrechts Archief en het Gelders Archief) weren geautomatiseerd bezoek of vragen om een mens-controle.
 - **Betaald of op aanvraag**: Archion, persoonskaarten van het CBG, MyHeritage, Ancestry, kampkaarten en dossiers bij het Nationaal Archief.
 
 Geef steeds de precieze vindplaats (toegang, inventarisnummer, aktenummer) en waarom het de moeite waard is, op volgorde van waarde.

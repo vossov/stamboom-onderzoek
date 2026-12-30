@@ -31,8 +31,26 @@ def main():
             P['1'] = dict(naam=sys.argv[2], geb='', overl='', plaats='', beroep='', feit='',
                           status='F', bronnen=[], levend=True)
             json.dump(P, open(pad, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    if not os.path.exists(f'{map_}/voortgang.md'):
+        with open(f'{map_}/voortgang.md', 'w', encoding='utf-8') as f:
+            f.write(voortgang())
     lettertypen(map_)
     print('Werkmap klaar:', map_)
+
+SOORTEN = ('akten geboorte, huwelijk, overlijden', 'doop-, trouw-, begraafboeken', 'scans gelezen',
+           'bevolkingsregister, gezinskaarten', 'militie en leger', 'nalatenschap en notaris',
+           'lidmaten, belasting, volkstelling', 'kranten (Delpher en regionaal)', 'boeken en tijdschriften',
+           'onderzoek van anderen, dorpssites', 'graven', 'oorlog', 'buitenland', "foto's")
+
+def voortgang():
+    takken = [str(n) for n in range(8, 16)]
+    tabel = ['| bronsoort | ' + ' | '.join(takken) + ' |', '|---' * 9 + '|']
+    tabel += ['| ' + s + ' |' + '  |' * 8 for s in SOORTEN]
+    return '\n'.join(['# Voortgang', '', 'Lees dit vóór elke ronde en werk het na elke ronde bij.', '',
+                      '## Grenzen en wensen van de gebruiker', '', '',
+                      '## Dekking per tak (kolom = nummer van de overgrootouder)', '',
+                      'x = gezocht, ! = geblokkeerd, leeg = nog niet', ''] + tabel +
+                     ['', '## Open punten', '', '', '## Voor de gebruiker', '', '', '## Geraadpleegd en geblokkeerd', '', ''])
 
 def lettertypen(map_):
     """Optioneel: zonder lettertypen gebruikt de pagina Georgia en het systeemlettertype."""
