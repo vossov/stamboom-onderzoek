@@ -4,7 +4,21 @@ Alleen als je subagents kunt starten en de gebruiker dat wil. Eén zoeker per ta
 
 Verdeel over losse takken, niet over generaties binnen één tak: een fout in één ouderpaar maakt alles erboven waardeloos. Tien zoekers met elk een tak kosten niet per se meer dan één die alles doet, maar ze bereiken de limiet wel sneller, en ze zien elkaars vondsten niet. Voor een kleine vraag is één zoeker genoeg.
 
-Zet in elke opdracht:
+## Rolverdeling bij een grote ronde
+
+Draai eerst `python3 <skillmap>/scripts/werklijst.py`: dat schrijft per tak `zoekers/tak-8.txt` tot en met `tak-15.txt` en zegt welke tak het zwakst is.
+
+| zoeker | opdracht |
+|---|---|
+| één per tak | de werklijst van die tak afwerken en per bronsoort melden wat wel en niet bekeken is (`dekking`) |
+| kranten en boeken | Delpher: kranten, maar ook boeken en tijdschriften op achternaam plus plaats; die worden makkelijk vergeten |
+| oude bedragen | alle bedragen omrekenen volgens `verhalen.md`, met bron |
+| huizen en monumenten | `panden.md` |
+| tegenlezers, aan het eind | de zwakste koppelingen en de verhalen proberen onderuit te halen |
+
+Schrijf de vaste afspraken in één bestand in de werkmap en laat elke zoeker dat eerst lezen; dan hoef je ze niet per opdracht te herhalen en vergeet je er geen.
+
+Zet in elke opdracht (of in dat bestand):
 
 - de werkmap, en dat de zoeker `data/` niet zelf wijzigt maar alleen zijn resultaatbestand in `zoekers/<naam>.json` schrijft;
 - welke nummers en welke vraag, en wat er al bekend of al doorzocht is;
@@ -31,6 +45,7 @@ Zet in elke opdracht:
   "broers_zussen": {"8": {"l": [["Anna Jansen", "1875 – 1876", "Zwolle", "https://..."]], "h": 2}},
   "verhalen": [{"rubriek": "Werk", "titel": "...", "tekst": "...", "personen": [8, 16],
                 "bronnen": [["https://...", "..."]], "jaar": 1874}],
+  "dekking": {"militie": "gedaan: ... / niet gedaan: ..."},
   "twijfel": ["..."],
   "voor_jou": ["wat alleen de gebruiker kan doen, met precieze vindplaats"]
 }

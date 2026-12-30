@@ -43,7 +43,7 @@ python3 <skillmap>/scripts/start.py <werkmap> "J. Jansen"
 cd <werkmap>
 ```
 
-Daarna staat alles in `<werkmap>/data/`. Draai de andere scripts vanuit de werkmap. `python3 <skillmap>/scripts/boom.py -h` toont alle opdrachten (`levend`, `nieuw`, `zet`, `bron`, `huwelijk`, `naam`, `verhaal`, `weeg`, `dubbel`, `open`, `maak`). `scripts/tak.py` maakt een aparte pagina voor één familiekant (zie stap 5).
+Daarna staat alles in `<werkmap>/data/`. Draai de andere scripts vanuit de werkmap. `python3 <skillmap>/scripts/boom.py -h` toont alle opdrachten (`levend`, `nieuw`, `zet`, `bron`, `huwelijk`, `naam`, `verhaal`, `weeg`, `dubbel`, `open`, `maak`). `scripts/tak.py` maakt een aparte pagina voor één familiekant (zie stap 5); `scripts/werklijst.py` zet per tak op een rij wat nog ontbreekt.
 
 Nummering (kwartierstaat): beginpersoon 1, vader van n is 2n, moeder 2n+1.
 
@@ -65,6 +65,8 @@ Lees `references/bronnen.md` voor waar je zoekt en welke valkuilen er zijn.
 Kijk eerst welke middelen je hebt. `scripts/zoek.py` en `scripts/toon.py` werken alleen als de omgeving de archiefsites mag bereiken. Wordt dat geweigerd, probeer dan niet via een andere opdracht alsnog, maar gebruik je webzoek- en leestools, of de browser van de gebruiker als die gekoppeld is. Kan dat ook niet, vraag de gebruiker dan of hij webzoeken aanzet, of geef hem gerichte zoekopdrachten en laat hem de uitkomst terugsturen.
 
 **Ga diep.** Vraagt de gebruiker om verder of dieper te zoeken of zelfstandig door te werken, en altijd na het eerste resultaat: lees `references/diepte.md` en volg het. Daarin staat wanneer een tak echt doorzocht is en wat je zonder te vragen doet.
+
+Na het eerste resultaat toont `python3 <skillmap>/scripts/werklijst.py` welke tak het dunst of zwakst is; geef die de volgende beurt. Staan er adressen of boerderijnamen in de boom, kijk dan of de huizen er nog zijn: `references/panden.md`.
 
 Werk binnen een tak van jong naar oud: elke generatie bouwt op de vorige. Zet elke vondst meteen in de boom met de link naar de bron.
 
@@ -118,7 +120,7 @@ De werkmap kan verdwijnen als het gesprek lang stilligt. Geef daarom na elke gro
 Heeft de gebruiker gevraagd om door te werken, werk dan door en houd dit voor het eind. Sluit anders elke ronde af met drie dingen, kort:
 
 1. **Wat erbij kwam**, concreet: aantal voorouders, verste jaartal, de mooiste vondst. Vertel die vondst als verhaaltje, niet als lijstje.
-2. **Wat jij nu kunt doen**: één of twee voorstellen die bij de vondsten passen (kranten rond een huwelijk, een oorlogsverleden, de andere kant van de familie, een emigrant volgen, een verhaal voor een verjaardag).
+2. **Wat jij nu kunt doen**: één of twee voorstellen die bij de vondsten passen (kranten rond een huwelijk, kijken of een oud huis er nog staat, een oorlogsverleden, de andere kant van de familie, een emigrant volgen, een verhaal voor een verjaardag).
 3. **Wat alleen de gebruiker kan vinden**: één of twee gerichte vragen ("Weet iemand waar oma geboren is? Daarmee kan ik waarschijnlijk generaties verder"). Leg uit wat het oplevert.
 
 Nodig uit om familie mee te laten kijken: de pagina doorsturen levert vaak correcties, foto's en verhalen op. Vertel dat hij later in hetzelfde gesprek of project kan terugkomen met "ga verder", en dat een gratis account tussendoor tegen een limiet kan lopen.

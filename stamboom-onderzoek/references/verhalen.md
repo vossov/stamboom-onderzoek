@@ -24,4 +24,10 @@ Eigen familiefoto's zijn het mooist; vraag daar eerst om. Archieffoto's laten me
 
 ## Bedragen van vroeger
 
-Reken alleen om met een bron (het IISG heeft een omrekening van de waarde van de gulden, het CBS de rekenmachine "Prijzen toen en nu") en schrijf "qua koopkracht nu ongeveer". Zonder bron laat je het oude bedrag staan.
+Reken elk oud bedrag om, in de verhalen én bij de persoon: gulden, daalder, stuiver, franc, mark en andere munten. Eén vergeten bedrag valt de lezer meteen op. `boom.py maak` waarschuwt voor een bedrag zonder omrekening in dezelfde zin; loop die lijst leeg.
+
+- Reken alleen met een bron: het CBS (rekenmachine "Prijzen toen en nu" en lange prijsreeksen, terug tot 1800) of de reeksen van het IISG voor oudere jaren.
+- Schrijf de eerste keer "qua koopkracht nu ongeveer € …", daarna "nu ongeveer"; rond af op twee cijfers en houd "per jaar" of "per dag" erbij.
+- Andere munt (francs in de Franse tijd, mark in Duitsland): eerst naar guldens met de koers van toen, met een bron, dan naar nu.
+- Een rij bedragen (belastingklassen, een boedel): één omrekening in de zin zelf is genoeg.
+- Geen betrouwbare bron voor dat jaar: laat het oude bedrag staan, zeg waarom, en schat niet.

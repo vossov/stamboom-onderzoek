@@ -30,7 +30,7 @@ Eerst een kandidaat, dan een akte die de relatie noemt. Heb je een nieuw paar, z
 
 ## Per persoon
 
-Na de data komt het leven: sterfdatum als die ontbreekt, kranten rond geboorte, huwelijk en overlijden (ook rouwadvertenties en dankbetuigingen), beroep, adressen, bezit, dienst en oorlog. Bij een gebeurtenis die het uitzoeken waard is: zoek naam, plaats en één woord (het beroep, de straat, het schip), en kijk wie er nog meer bij betrokken was.
+Na de data komt het leven (en of het huis er nog staat, zie `panden.md`): sterfdatum als die ontbreekt, kranten rond geboorte, huwelijk en overlijden (ook rouwadvertenties en dankbetuigingen), beroep, adressen, bezit, dienst en oorlog. Bij een gebeurtenis die het uitzoeken waard is: zoek naam, plaats en één woord (het beroep, de straat, het schip), en kijk wie er nog meer bij betrokken was.
 
 ## Niets vergeten in een lang gesprek
 

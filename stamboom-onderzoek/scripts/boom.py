@@ -116,6 +116,10 @@ def bouw():
     open(H+'stamboom.html','w',encoding='utf-8').write(h); return P,KV,M,V,h
 def jr(s):
     m=re.search(r'(\d{4})',s or ''); return int(m[1]) if m else None
+GELD=re.compile(r'ƒ\s?\d[\d.,]*|(?-i:\bf\s\d[\d.,]*)|\w*(?:honderd|duizend)\s(?:gulden|francs?)\b|\bfl?\.\s?\d[\d.,]*|\d[\d.,]*\s(?:gulden|daalders?|rijksdaalders?|stuivers?|cent|francs?|franken|reichsmark|mark|dukaten|roebels?)\b',re.I)
+def zonder_omrekening(tekst):
+    """Bedragen in een zin waarin geen omrekening staat."""
+    return [m[0].rstrip('.,') for z in re.split(r'(?<=[.!?])\s+(?=[A-ZÀ-Þ‘"“])',str(tekst)) if not re.search(r'€|nu (ongeveer|zo.n)|koopkracht',z) for m in GELD.finditer(z)]
 def controle(P,KV,M,V,h):
     f=[]; w=[]
     for k,v in P.items():
@@ -140,6 +144,10 @@ def controle(P,KV,M,V,h):
             for r in rijen:
                 if not (r[-2].startswith('http') or r[-2]=='' and 'niet gelinkt' in r[-1]): f.append(f'details {k}: {soort} zonder bron')
                 if soort=='adres' and (jr(r[0]) or 9999)>1950: f.append(f'details {k}: adres na 1950')
+    teksten=[(f'persoon {k}',v.get('feit','')) for k,v in P.items()]+[(f'persoon {k}',r[0] if soort=='weetje' else r[1]) for k,d in L('details.json',{}).items() for soort,rijen in d.items() if soort!='adres' for r in rijen]+[(f'verhaal "{v["titel"]}"',v.get('tekst','')) for v in V]
+    for waar,tekst in teksten:
+        z=zonder_omrekening(tekst)
+        if z: w.append(f'{waar}: bedrag zonder omrekening naar nu ({", ".join(z[:4])})')
     for v in V:
         if not v['bronnen']: f.append('verhaal zonder bron: '+v['titel'])
         for b in v.get('beelden',[]):
