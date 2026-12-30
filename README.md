@@ -25,3 +25,7 @@ Zoek alvast bij elkaar wat je hebt: namen en geboortedata van ouders en grootoud
 - Zet nooit je eigen familiegegevens in deze repository.
 
 Loopt er iets vast? Meld het bij **Issues**.
+
+## Licentie
+
+[MIT](LICENSE): je mag de skill vrij gebruiken, aanpassen en verspreiden, zolang de licentietekst erbij blijft.
