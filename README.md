@@ -19,6 +19,7 @@ Zoek alvast bij elkaar wat je hebt: namen en geboortedata van ouders en grootoud
 ## Goed om te weten
 
 - **Levenden** staan alleen met voorletter en achternaam op de pagina. Vraag het je familie toch even voordat je iets openbaar deelt.
+- **Eén kant doorsturen.** Vraag Claude om een aparte pagina voor alleen de familie van je vader of moeder.
 - **Fouten kunnen.** Bij elke persoon staat hoe zeker het is en waar het vandaan komt. Controleer wat belangrijk voor je is.
 - Hij is vooral gemaakt voor **Nederlandse bronnen**. Voor Duitsland en België zijn er aanwijzingen; Turkije en Griekenland zijn nog niet in de praktijk geprobeerd.
 - In een gewoon Claude-gesprek kunnen de zoekscripts de archieven mogelijk niet bereiken. Claude zoekt dan via het web, en dat gaat minder diep.

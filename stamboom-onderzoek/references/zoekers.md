@@ -8,8 +8,9 @@ Zet in elke opdracht:
 
 - de werkmap, en dat de zoeker `data/` niet zelf wijzigt maar alleen zijn resultaatbestand in `zoekers/<naam>.json` schrijft;
 - welke nummers en welke vraag, en wat er al bekend of al doorzocht is;
+- de grenzen die de gebruiker stelde: onderwerpen die niet op de pagina mogen en familie of stambomen die erbuiten blijven. Een zoeker weet daar niets van als jij het niet zegt;
 - de vaste regels uit SKILL.md letterlijk (niets verzinnen, levenden niet onderzoeken, niet inloggen of betalen, controles niet omzeilen);
-- de grens voor Delpher/KB: alleen via `zoek.py`, geen eigen scripts ernaast;
+- de grens voor Delpher/KB: alleen via `zoek.py`, geen eigen scripts ernaast. Geef de kranten aan één zoeker; meer zoekers halen daar niet meer op, de grens is gezamenlijk;
 - letterlijk: geen downloadlinks openen, geen sites die automatisch bezoek weigeren, geen accounts van de gebruiker doorzoeken. Zoekers gaan hier in de praktijk soms overheen, dus controleer het in hun verslag;
 - dat hij in zijn verslag alle geraadpleegde bronnen noemt, ook die niets opleverden;
 - dat hij tabbladen sluit die hij opende;

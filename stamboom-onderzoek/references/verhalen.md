@@ -24,4 +24,4 @@ Eigen familiefoto's zijn het mooist; vraag daar eerst om. Archieffoto's laten me
 
 ## Bedragen van vroeger
 
-Reken alleen om met een bron (het IISG heeft een omrekening van de waarde van de gulden) en schrijf "qua koopkracht nu ongeveer". Zonder bron laat je het oude bedrag staan.
+Reken alleen om met een bron (het IISG heeft een omrekening van de waarde van de gulden, het CBS de rekenmachine "Prijzen toen en nu") en schrijf "qua koopkracht nu ongeveer". Zonder bron laat je het oude bedrag staan.

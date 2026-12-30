@@ -42,6 +42,15 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 | Emigratie | passagierslijsten en het nationale archief van het doelland |
 | Overig | FamilySearch (zie hieronder), online-begraafplaatsen.nl, Geneanet |
 
+## Nalatenschap (memorie van successie)
+
+Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak een opgave van de nalatenschap: sterfdatum, erfgenamen (soms ook kinderen uit een eerder huwelijk), huizen, land en schulden. Voor verhalen en zwakke schakels is dit een van de beste bronnen.
+
+- Zoek eerst in de index of de "tafel V-bis" van het belastingkantoor van de sterfplaats; daar staat het nummer van de memorie.
+- Voor Noord-Brabant (BHIC) en Utrecht (Het Utrechts Archief) waren de scans eind 2026 gratis te bekijken; de gebruiker opent ze zelf. Elders verschilt het per archief.
+- Viel er weinig te erven, dan is er soms niets of alleen een korte verklaring. Dat zegt ook iets, maar trek er niet te veel uit.
+- Bedragen en schulden van een voorouder kunnen pijnlijk liggen: vertel ze eerst in het gesprek.
+
 ## Valkuilen
 
 - **Plaats van het archief is niet de plaats van de gebeurtenis.** Gelderse doopboeken staan soms op "Arnhem"; de echte plaats staat in de opmerking bij de gebeurtenis.

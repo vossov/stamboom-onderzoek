@@ -114,7 +114,7 @@ function ringen(){const f=Math.max(0,Math.min(1,(letter()/px1()-1.05)/.6));MIDDE
 /* telefoon: de cirkel zo groot dat wat eronder staat helemaal past, of dat de rand van het scherm tussen twee regels valt */
 function passend(){
   const R=$('rol'), E=$('eerst'), zet=(k,v)=>E.style.setProperty(k,v);
-  if(!smal()){E.removeAttribute('style');return}
+  if(!smal()){E.removeAttribute('style');R.style.removeProperty('--eerst');return}
   const hoog=R.clientHeight; if(!hoog) return;
   const top=innerWidth-12, laag=Math.min(top,248), wens=Math.min(top,Math.max(laag,hoog*.6)), K=$('kaart');
   const vast=['naarverhaal','legenda','bediening'].reduce((t,i)=>{const e=$(i), c=getComputedStyle(e);return t+(e.hidden?0:e.offsetHeight+parseFloat(c.marginTop)+parseFloat(c.marginBottom))},parseFloat(getComputedStyle($('stage')).paddingTop));

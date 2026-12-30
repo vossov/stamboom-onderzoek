@@ -43,7 +43,7 @@ python3 <skillmap>/scripts/start.py <werkmap> "J. Jansen"
 cd <werkmap>
 ```
 
-Daarna staat alles in `<werkmap>/data/`. Draai de andere scripts vanuit de werkmap. `python3 <skillmap>/scripts/boom.py -h` toont alle opdrachten (`levend`, `nieuw`, `zet`, `bron`, `huwelijk`, `naam`, `verhaal`, `weeg`, `dubbel`, `open`, `maak`).
+Daarna staat alles in `<werkmap>/data/`. Draai de andere scripts vanuit de werkmap. `python3 <skillmap>/scripts/boom.py -h` toont alle opdrachten (`levend`, `nieuw`, `zet`, `bron`, `huwelijk`, `naam`, `verhaal`, `weeg`, `dubbel`, `open`, `maak`). `scripts/tak.py` maakt een aparte pagina voor één familiekant (zie stap 5).
 
 Nummering (kwartierstaat): beginpersoon 1, vader van n is 2n, moeder 2n+1.
 
@@ -96,6 +96,15 @@ Openbaar delen kiest de gebruiker zelf. Zeg er dan duidelijk bij dat iedereen me
 
 De pagina volgt de tekstgrootte van het toestel en is gemaakt voor jong en oud: grote knoppen, altijd een weg terug, verhalen als één leespagina. Houd dat zo als je iets aanpast. Vraagt de gebruiker om een ander ontwerp, laat dan eerst twee of drie voorbeelden zien en bouw pas na zijn keuze. Je test in een nagebootste browser; vraag hem op zijn eigen telefoon te kijken.
 
+**Een aparte pagina voor één familiekant.** Wil iemand de stamboom doorsturen naar bijvoorbeeld de familie van zijn vader, dan hoeven die de andere kant niet te zien:
+
+```
+python3 <skillmap>/scripts/tak.py 2 ../kant_vader
+cd ../kant_vader && python3 <skillmap>/scripts/boom.py maak
+```
+
+Het nummer is de persoon die in het midden komt. Verhalen die ook de andere kant noemen vallen eruit en het script noemt ze; herschrijf de moeite waard zijnde in `data/tak_2.json` (met `"vervangt": "oude titel"`) en draai opnieuw. Lees de nieuwe pagina na op namen en verwijzingen naar de andere kant, ook in verhalen en notities. Publiceer haar als een eigen privé artefact; de gebruiker beslist of hij haar deelt. Ze werkt zichzelf niet bij: draai na nieuwe vondsten `tak.py` en `maak` opnieuw.
+
 Titel en de namen van de takken stel je in `data/config.json` in: `{"titel": "...", "takken": [[4,"Jansen"],[5,"de Vries"],[6,"Bakker"],[7,"Visser"]], "stand": "maart 2027", "bronnen_tekst": "..."}`. Zonder dit bestand zijn het de vier grootouders, of de overgrootouders als er daar vijf of meer van bekend zijn.
 
 ## 6. Bewaren en verdergaan
@@ -120,7 +129,7 @@ Deze gaan voor, ook als de gebruiker haast heeft.
 
 **Niets verzinnen.** Wat onbekend is blijft leeg, wat onzeker is noem je onzeker. Elke vondst krijgt een bron. Twee kandidaten voor dezelfde ouder betekent: niet kiezen, maar beide noemen.
 
-**Levenden beschermen.** Van levende mensen staan alleen voorletter en achternaam op de pagina, nergens voornamen, data, plaats of beroep, ook niet in titels, verhalen, bronlabels of advertenties die je citeert (een kind in een rouwadvertentie kan nog leven). Geboren minder dan 110 jaar geleden zonder gevonden overlijden telt als levend. Zoek niet naar levende mensen en link niet naar pagina's die hen met naam noemen. Zet hun voornamen als patroon in `data/verboden.json`, dan weigert de bouw een pagina waar ze in staan.
+**Levenden beschermen.** Van levende mensen staan alleen voorletter en achternaam op de pagina, nergens voornamen, data, plaats of beroep, ook niet in titels, verhalen, bronlabels of advertenties die je citeert (een kind in een rouwadvertentie kan nog leven). Geboren minder dan 110 jaar geleden zonder gevonden overlijden telt als levend. Zoek niet naar levende mensen en link niet naar pagina's die hen met naam noemen. Zet hun voornamen als patroon in `data/verboden.json`, dan weigert de bouw een pagina waar ze in staan. Let ook op stukken die huisgenoten opsommen, zoals gezinskaarten, oorlogsvragenlijsten en familiepagina's: kunnen daar levenden op staan, noem dan de vindplaats zonder link (link `""`, met "niet gelinkt" in het label).
 
 **Voorzichtig met pijnlijke dingen.** Ziekte, straf, gevangenis, foute keuzes in de oorlog, faillissement of familieruzies gaan niet op de pagina zonder dat de gebruiker daar bewust voor kiest, en over levenden nooit. Vertel een gevoelige vondst eerst rustig in het gesprek; niet iedereen wil dit weten.
 

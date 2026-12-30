@@ -18,6 +18,8 @@
   python3 boom.py maak                                  bouwen en alle controles
   python3 boom.py maak --los                            ook stamboom_los.html, met de beelden erin (om als één bestand te delen)
 
+Een aparte pagina voor één kant van de familie maak je met tak.py.
+
 Beelden bij een verhaal staan in de map beeld/ en in het verhaal als
   ["beeld/naam.jpg", breedte, hoogte, "onderschrift", "maker", "jaar", "licentie", "https://pagina", "naam van de collectie"]
 """
@@ -63,6 +65,8 @@ def config(P):
             w=re.sub(r'\(.*?\)','',P[n]['naam']).split(); i=next((i for i,x in enumerate(w) if i and x.lower() in('van','de','den','der','ten','ter','du')),len(w)-1)
             a=' '.join(w[i:]) or n; return a[0].upper()+a[1:]
         c['takken']=[[int(n),achter(n)] for n in (map(str,range(8,16)) if sum(str(n) in P for n in range(8,16))>4 else ('4','5','6','7')) if n in P]
+        namen=[a for _,a in c['takken']]
+        c['takken']=[[n,f'{a} ({P[str(n)]["naam"].split()[0]})' if namen.count(a)>1 else a] for n,a in c['takken']]
     return c
 def aliassen(P):
     """Uit data/alias.json ({"24":{"van":16,"zeker":true}}) alle dubbele nummers, ook die van de voorouders erboven."""
@@ -124,7 +128,8 @@ def controle(P,KV,M,V,h):
         if b and o and not 0<=o-b<=105: f.append(f'{k} {v["naam"]}: leeftijd {o-b} klopt niet')
         kind=P.get(str(n//2)); kb=jr(kind['geb']) if kind and not kind.get('levend') else None
         if b and kb and not 15<=kb-b<=(52 if n%2 else 75): f.append(f'{k} {v["naam"]}: {kb-b} jaar bij geboorte van {n//2} {kind["naam"]}')
-        if o and kb and o<kb-(0 if n%2 else 1): f.append(f'{k} {v["naam"]}: overleden voor geboorte van {n//2}')
+        ol=max(int(y) for y in re.findall(r'\d{4}',v['overl'])) if o else None          # 'tussen 1668 en 1683': het laatste jaar telt
+        if o and kb and ol<kb-(0 if n%2 else 1) and not v['overl'].startswith('na '): f.append(f'{k} {v["naam"]}: overleden voor geboorte van {n//2}')
         if v['status'] not in ('A','W','D','F'): f.append(f'{k}: status {v["status"]}')
         if v['status']=='A' and not v['bronnen']: w.append(f'{k} {v["naam"]}: status A zonder bron')
         if n>1 and str(n//2) not in P: f.append(f'{k}: kind {n//2} ontbreekt')
@@ -133,7 +138,7 @@ def controle(P,KV,M,V,h):
         if k not in P or P[k].get('levend'): f.append(f'details {k}: geen overleden persoon in de boom')
         for soort,rijen in v.items():
             for r in rijen:
-                if not r[-2].startswith('http'): f.append(f'details {k}: {soort} zonder bron')
+                if not (r[-2].startswith('http') or r[-2]=='' and 'niet gelinkt' in r[-1]): f.append(f'details {k}: {soort} zonder bron')
                 if soort=='adres' and (jr(r[0]) or 9999)>1950: f.append(f'details {k}: adres na 1950')
     for v in V:
         if not v['bronnen']: f.append('verhaal zonder bron: '+v['titel'])
