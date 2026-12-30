@@ -1,0 +1,38 @@
+# Meerdere zoekers tegelijk
+
+Alleen als je subagents kunt starten en de gebruiker dat wil. Eén zoeker per tak of open eind, plus aan het eind een of twee tegenlezers die proberen de zwakste koppelingen en de verhalen onderuit te halen. Een tegenlezer die niets zelf bedacht heeft, vindt meer.
+
+Verdeel over losse takken, niet over generaties binnen één tak: een fout in één ouderpaar maakt alles erboven waardeloos. Tien zoekers met elk een tak kosten niet per se meer dan één die alles doet, maar ze bereiken de limiet wel sneller, en ze zien elkaars vondsten niet. Voor een kleine vraag is één zoeker genoeg.
+
+Zet in elke opdracht:
+
+- de werkmap, en dat de zoeker `data/` niet zelf wijzigt maar alleen zijn resultaatbestand in `zoekers/<naam>.json` schrijft;
+- welke nummers en welke vraag, en wat er al bekend of al doorzocht is;
+- de vaste regels uit SKILL.md letterlijk (niets verzinnen, levenden niet onderzoeken, niet inloggen of betalen, controles niet omzeilen);
+- de grens voor Delpher/KB: alleen via `zoek.py`, geen eigen scripts ernaast;
+- letterlijk: geen downloadlinks openen, geen sites die automatisch bezoek weigeren, geen accounts van de gebruiker doorzoeken. Zoekers gaan hier in de praktijk soms overheen, dus controleer het in hun verslag;
+- dat hij in zijn verslag alle geraadpleegde bronnen noemt, ook die niets opleverden;
+- dat hij tabbladen sluit die hij opende;
+- een kort eindbericht: wat gevonden, wat niet, wat alleen de gebruiker kan doen.
+
+## Resultaatformaat
+
+`python3 <skillmap>/scripts/samenvoegen.py zoekers/naam.json` verwerkt dit. Alle delen zijn optioneel.
+
+```json
+{
+  "personen": {"16": {"naam": "Piet Jansen", "geb": "ged. 3 mei 1761", "overl": "4 jun 1830",
+                      "plaats": "Zwolle", "beroep": "", "feit": "", "status": "A",
+                      "bronnen": [["https://www.openarchieven.nl/...", "Doop 1761"]]}},
+  "aanvullingen": {"8": {"beroep": [["1910", "timmerman", "https://...", "Geboorteakte"]],
+                         "adres":  [["1920", "Kerkstraat 1, Zwolle", "https://...", "Gezinskaart"]],
+                         "weetje": [["Zin met een vondst.", "https://...", "Krant, datum"]]}},
+  "broers_zussen": {"8": {"l": [["Anna Jansen", "1875 – 1876", "Zwolle", "https://..."]], "h": 2}},
+  "verhalen": [{"rubriek": "Werk", "titel": "...", "tekst": "...", "personen": [8, 16],
+                "bronnen": [["https://...", "..."]], "jaar": 1874}],
+  "twijfel": ["..."],
+  "voor_jou": ["wat alleen de gebruiker kan doen, met precieze vindplaats"]
+}
+```
+
+`h` is het aantal broers en zussen die wel bekend zijn maar niet getoond worden omdat ze nog kunnen leven. Adressen alleen tot 1950. Na samenvoegen: verhalen wegen (`boom.py weeg`), `nakijken.py`, dan bouwen. Lees `twijfel` voordat je iets als zeker vertelt. Kijk of nieuwe vondsten botsen met wat er al staat voordat je ze samenvoegt, en meld de gebruiker alleen de samenvatting.

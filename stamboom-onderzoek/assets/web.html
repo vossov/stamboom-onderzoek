@@ -1,0 +1,49 @@
+<div id="app" data-view="cirkel">
+<div id="rol"><div id="eerst">
+<header>
+ <h1 class="weg">{{TITEL}}</h1>
+ <nav id="nav" aria-label="Onderdelen">
+  <button data-ga="cirkel"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M12 15v6"/></svg><span>Stamboom</span></button>
+  <button data-ga="verhalen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 6 4 3 5v14c3-1 6-1 9 1 3-2 6-2 9-1V5c-3-1-6-1-9 1zM12 6v14"/></svg><span>Verhalen<i> lezen</i></span></button>
+  <button data-ga="zoek"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><span>Naam zoeken</span></button>
+ </nav>
+</header>
+<main id="stage">
+ <button id="naarverhaal" hidden>Terug naar de verhalen</button>
+ <svg id="fan" viewBox="-202 -202 404 404" tabindex="0" role="group" aria-label="Stamboom in een cirkel. Met de pijltjestoetsen loopt u langs de namen, met Enter gaat u erheen."></svg>
+ <p id="legenda"></p>
+ <div id="bediening" role="group" aria-label="De stamboom bedienen">
+  <button id="terug"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5l-7 7 7 7M4 12h17"/></svg><span>Terug</span></button>
+  <button id="zfit"><svg id="mini" viewBox="-13 -13 26 26" aria-hidden="true"></svg><span>Naar het begin</span></button>
+ </div>
+</main>
+<section id="kaart" aria-label="Gekozen persoon"></section>
+</div>
+<section id="persoonpag" class="pagina" aria-label="Over deze persoon">
+ <div class="balk"><button data-terug="cirkel">Terug naar de stamboom</button></div>
+ <div id="inhoud"><div id="persoon"></div>
+ <footer>{{VOETTEKST}}</footer></div>
+</section>
+</div>
+<section id="lijstpag" class="pagina" aria-label="Verhalen lezen">
+ <div class="balk"><button data-terug="cirkel">Terug naar stamboom</button><button id="naarboven">Boven</button></div>
+ <div class="vel" id="verhalen"></div>
+</section>
+<section id="zoekpag" class="pagina" aria-label="Zoeken">
+ <div class="vel breed">
+  <h2 tabindex="-1">Naam zoeken</h2>
+  <div class="zoekvelden">
+   <label class="veld groei"><span>Naam, plaats of beroep</span><input id="zoek" type="search" autocomplete="off" autocorrect="off" spellcheck="false" enterkeyhint="search"></label>
+   <label class="veld"><span>Familietak</span><select id="zoektak"></select></label>
+   <button id="wis" class="knop licht">Wis alles</button>
+  </div>
+  <p id="gevonden" role="status"></p>
+  <div id="lijst"></div>
+ </div>
+</section>
+<section id="cijferpag" class="pagina" aria-label="In cijfers"><div class="balk"><button data-terug="cirkel">Terug naar de stamboom</button></div><div class="vel" id="cijfers"></div></section>
+<p id="melding" role="status"></p>
+<i id="maat" aria-hidden="true"></i>
+<div id="tip" aria-hidden="true"></div>
+<p id="stem" class="weg" aria-live="polite"></p>
+</div>
