@@ -119,6 +119,7 @@ ul.sib small{color:var(--mut);font-size:var(--bij)}
 ul.tijd li{display:flex;flex-wrap:wrap;gap:2px 12px;padding:11px 0;border-bottom:1px solid var(--rule)}
 ul.tijd span{color:var(--mut);flex:0 0 5em}
 ul.tijd.dag span{flex-basis:4em}
+ul.tijd.dag.jaren span{flex-basis:7em}
 ul.tijd div{flex:1 1 11rem;overflow-wrap:anywhere}
 ul.tijd small{font-size:var(--bij);color:var(--mut)}
 ul.tijd a{display:block;padding:10px 0 4px}

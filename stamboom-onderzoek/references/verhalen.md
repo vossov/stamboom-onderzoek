@@ -4,15 +4,28 @@
 
 Opbouw: wat gebeurde er, wat zegt de bron, wat is onzeker. Gewone taal, geen opsmuk, eigen woorden; citeer hooguit een korte zin. Overledenen bij naam, levenden niet.
 
-Drie niveaus (`boom.py weeg`): 3 bijzonder (oorlog, redding, een ramp, een breuk in het leven), 2 verhaal, 1 aantekening (één feitje). Wees zuinig met 3, anders zegt de ster niets meer. Elk verhaal heeft één hoofdpersoon.
+Drie niveaus (`boom.py weeg`): 3 bijzonder (oorlog, redding, een ramp, een verre zeereis of emigratie, een breuk in het leven), 2 verhaal, 1 aantekening (één feitje). Wees zuinig met 3, anders zegt de ster niets meer. Elk verhaal heeft één hoofdpersoon.
 
 Geen verzamelverhalen: uitleg over een naam, huis of plek hoort bij de persoon of het gezin. Over een achternaam schrijf je een korte aantekening bij de oudste voorouder die hem draagt, met hoe zeker dat is.
+
+Loop na elke ronde de feitjes bij de personen nog eens na. Verdronk iemand, voer hij naar Azië, stierf een bruidegom vóór de bruiloft, trouwde iemand opvallend jong: maak er een verhaal van. Wat alleen op een persoonskaart staat, leest bijna niemand.
 
 Schrijf niet wat je alleen vermoedt als feit. "Hij was daar toen" en "de bron noemt die dag" zijn twee verschillende dingen. Zet bij een gevolgtrekking dat het er een is.
 
 Een familieverhaal mag op de pagina als de gebruiker dat wil en het over overledenen gaat. Noem het dan een familieverhaal. Bevestigt geen bron het, zeg dat; dat maakt het niet onwaar.
 
 Extra velden, als je ze hebt: `jaar` (plaats in de tijd), `tijdlijn` ([["09.30", "wat er gebeurde"]]), `stukken` ([[titel, uitgeschreven tekst, uitleg, link, bronnaam]]) voor een kort origineel stuk zoals een brief of logboek dat vrij gebruikt mag worden, en `beelden`.
+
+## Familieverhalen over afkomst
+
+"Wij stammen van de hugenoten (of de Noormannen, of adel) af." Neem het serieus en toets het:
+
+- Wat is de oudste vermelding van de naam, en klopt die met de tijd en het geloof van die groep? Woonde de familie er al vóór de komst van de groep, dan is het onwaarschijnlijk.
+- Akten van gewone mensen gaan zelden verder terug dan de 16e eeuw. Alles van eerder is niet te bewijzen; zeg dat.
+- Een gewone bijnaam of beroepsnaam is op veel plaatsen los van elkaar ontstaan. Gelijke naam is geen verwantschap.
+- De achternaam loopt niet altijd van vader op zoon (een kind van een ongehuwde moeder krijgt haar naam). Kijk dat na voor je iets zegt over een DNA-test: het Y-chromosoom volgt de vaderlijn, niet de naam.
+
+Zeg wat de bronnen wel en niet dragen, zonder het verhaal belachelijk te maken.
 
 ## Foto's
 

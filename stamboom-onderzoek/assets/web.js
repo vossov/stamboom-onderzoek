@@ -367,7 +367,7 @@ function jaren(r){
   if(x.weetje&&x.weetje.length) h+='<h3>Uit de bronnen</h3><ul class="tijd los">'+x.weetje.map(a=>`<li><div>${esc(a[0])}${bron(a[1],a[2])}</div></li>`).join('')+'</ul>';
   return h;
 }
-const tijdlijn=r=>r&&r.length?'<h5>Die dag, voor zover bekend</h5><ul class="tijd dag">'+r.map(a=>`<li><span>${esc(a[0])}</span><div>${esc(a[1])}</div></li>`).join('')+'</ul>':'';
+const tijdlijn=r=>r&&r.length?'<h5>Tijdlijn, voor zover bekend</h5><ul class="tijd dag'+(r.some(a=>/1[5-9]\d\d/.test(a[0]))?' jaren':'')+'">'+r.map(a=>`<li><span>${esc(a[0])}</span><div>${esc(a[1])}</div></li>`).join('')+'</ul>':'';
 const stukken=r=>(r||[]).map(a=>`<details class="stuk"><summary>Het stuk zelf: ${esc(a[0])}</summary><blockquote>${esc(a[1]).replace(/\n/g,'<br>')}</blockquote><p>${esc(a[2])}</p><p><a href="${esc(a[3])}" target="_blank" rel="noopener">${esc(a[4])}</a></p></details>`).join('');
 const smal=()=>!matchMedia('(min-width:1000px)').matches;
 const zacht=()=>rustig()?'auto':'smooth';

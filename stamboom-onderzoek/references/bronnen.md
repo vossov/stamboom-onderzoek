@@ -19,6 +19,9 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 - Zoek dopen van andere kinderen van hetzelfde paar; getuigen zijn vaak familie.
 - Kijk in buurdorpen, en vóór 1811 op patroniem.
 - Open Archieven geeft per vraag maar een deel van de treffers en noemt bij twee namen alleen de personen van de eerste naam. Maak de vraag smaller en draai de namen om. Een jaartal in de vraag filtert niet betrouwbaar; `zoek.py` controleert dat zelf.
+- Trouwboeken noemen soms de boerderij ("op ... te ..."). Dat kan een bijnaam of latere achternaam verklaren en is een extra zoeknaam.
+- Iemand kan onder twee achternamen voorkomen (achternaam, patroniem, boerderijnaam). Zoek het huwelijk en de dopen ook onder de andere.
+- Geen doop in het gereformeerde boek? Kijk bij de andere kerken. Doopsgezinden doopten op latere leeftijd; hun kinderboeken noemen geboortes met beide ouders.
 - Dezelfde akte staat soms bij twee archieven. Eén bron is genoeg; twee keer dezelfde akte is geen dubbel bewijs.
 
 ## Bijzondere sporen
@@ -50,6 +53,17 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 | Verdwenen pagina | een webarchief (alleen voor pagina's die weg zijn, niet om een weigering te omzeilen) |
 | Overig | FamilySearch (zie hieronder), online-begraafplaatsen.nl, Geneanet, Europeana (beeld) |
 
+## Verre zeereizen (VOC)
+
+De index van opvarenden geeft alleen de indiensttreding. Het verhaal zit erachter.
+
+- Lees de rekening van deze persoon in het scheepssoldijboek (Nationaal Archief, toegang 1.04.02; de index verwijst ernaar): loon, schuld, op welke schepen en posten hij diende, wie geld kreeg (vaak vrouw, moeder of kinderen, met naam) en hoe zijn dienst eindigde.
+- Volg zijn eigen posten. Neem niet aan dat hij naar Batavia ging: hij kan aan de Kaap van boord zijn gegaan en op Ceylon hebben gediend.
+- Controleer data uit de index op de scan; een aankomstdatum kan er weken naast zitten.
+- Aankomstverslagen (bijvoorbeeld bij de Kaap) geven doden, zieken, stormen en route. vocsite.nl geeft de gegevens van het schip.
+- Vond je geen gevechten of muiterij, zeg dat; vul het niet in met wat op zulke reizen wel gebeurde.
+- Dagregisters, Generale Missiven en TANAP weren eind 2026 automatisch bezoek; de gebruiker opent ze zelf.
+
 ## Nalatenschap (memorie van successie)
 
 Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak een opgave van de nalatenschap: sterfdatum, erfgenamen (soms ook kinderen uit een eerder huwelijk), huizen, land en schulden. Voor verhalen en zwakke schakels is dit een van de beste bronnen.
@@ -66,6 +80,7 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 - **Spelling wisselt** (ij/y, c/k, ck/k, v/f) en vóór 1811 zijn er vaak patroniemen in plaats van achternamen. `zoek.py paren` gebruikt jokers.
 - **Een naam die klopt is nog geen bewijs.** Controleer leeftijd, plaats en de namen van ouders of partner. Zoek actief naar een tweede kandidaat.
 - **Stambomen van anderen** kopiëren elkaars fouten. Status D tot een akte het bevestigt.
+- **Een akte bewijst één schakel.** De overlijdensakte van een kind bewijst wie diens ouders waren, niet dat dat kind jouw voorouder is. Geef elke schakel haar eigen status.
 - **Ook een akte kan fout zijn.** Bij een overlijden is de aangever vaak geen familie. Leg de namen van de ouders naast de doop en de akten van broers en zussen; botst het, noem beide en zeg wat je aanhoudt.
 - **Een patroniem geeft alleen de voornaam van de vader.** Maak daar geen aparte voorouder van: dat blaast de teller op zonder dat je iets weet.
 - **Vernoeming** (eerste zoon naar vaders vader) is een aanwijzing, geen bewijs.
