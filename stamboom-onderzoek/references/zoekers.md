@@ -28,6 +28,9 @@ Zet in elke opdracht (of in dat bestand):
 - letterlijk: geen downloadlinks openen, geen sites die automatisch bezoek weigeren, geen accounts van de gebruiker doorzoeken. Zoekers gaan hier in de praktijk soms overheen, dus controleer het in hun verslag;
 - dat hij in zijn verslag alle geraadpleegde bronnen noemt, ook die niets opleverden;
 - dat hij tabbladen sluit die hij opende;
+- dat hij zijn resultaatbestand tussendoor wegschrijft, niet pas aan het eind. Een herstart of limiet kan een zoeker afbreken; met een bestand kun je hem hervatten of een ander verder laten gaan;
+- dat hij eerst de lijst met geweigerde sites in de werkmap leest en die aanvult zodra een site weigert. Anders komt een tweede zoeker via een andere weg op dezelfde geweigerde site;
+- dat hij niet wacht op toestemming: een toestemmingsvraag van een zoeker ziet de gebruiker soms niet. Regel downloads vooraf in het gesprek (titel en bron); wat niet geregeld is slaat de zoeker over en meldt hij;
 - een kort eindbericht: wat gevonden, wat niet, wat alleen de gebruiker kan doen.
 
 ## Resultaatformaat

@@ -6,6 +6,8 @@ Opbouw: wat gebeurde er, wat zegt de bron, wat is onzeker. Gewone taal, geen ops
 
 Drie niveaus (`boom.py weeg`): 3 bijzonder (oorlog, redding, een ramp, een breuk in het leven), 2 verhaal, 1 aantekening (één feitje). Wees zuinig met 3, anders zegt de ster niets meer. Elk verhaal heeft één hoofdpersoon.
 
+Geen verzamelverhalen: uitleg over een naam, huis of plek hoort bij de persoon of het gezin. Over een achternaam schrijf je een korte aantekening bij de oudste voorouder die hem draagt, met hoe zeker dat is.
+
 Schrijf niet wat je alleen vermoedt als feit. "Hij was daar toen" en "de bron noemt die dag" zijn twee verschillende dingen. Zet bij een gevolgtrekking dat het er een is.
 
 Een familieverhaal mag op de pagina als de gebruiker dat wil en het over overledenen gaat. Noem het dan een familieverhaal. Bevestigt geen bron het, zeg dat; dat maakt het niet onwaar.

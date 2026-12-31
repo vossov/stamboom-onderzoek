@@ -15,7 +15,7 @@ Gericht op Nederland. Voor andere landen: `buitenland.md`. Toegang en voorwaarde
 
 - Zoek op achternaam, plaats, periode en soort akte, niet op de volledige naam. Voornamen wisselen: Nicolaas, Claas en Klaas; Johanna, Jannigje en Jenneke; Adrianus en Arie.
 - Eerst een kandidaat (een doop die past), dan een akte die de relatie noemt (huwelijk of overlijden met de ouders erbij).
-- Overlijdensakten na 1811 noemen vaak de ouders. Begin bij iedereen zonder sterfdatum die na 1811 leefde.
+- Overlijdensakten na 1811 noemen vaak de ouders. Begin bij iedereen zonder sterfdatum die na 1811 leefde. Ook wie rond 1760 geboren is: zo krijg je een generatie van vóór 1811 zonder doopboek.
 - Zoek dopen van andere kinderen van hetzelfde paar; getuigen zijn vaak familie.
 - Kijk in buurdorpen, en vóór 1811 op patroniem.
 - Open Archieven geeft per vraag maar een deel van de treffers en noemt bij twee namen alleen de personen van de eerste naam. Maak de vraag smaller en draai de namen om. Een jaartal in de vraag filtert niet betrouwbaar; `zoek.py` controleert dat zelf.
@@ -66,6 +66,8 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 - **Spelling wisselt** (ij/y, c/k, ck/k, v/f) en vóór 1811 zijn er vaak patroniemen in plaats van achternamen. `zoek.py paren` gebruikt jokers.
 - **Een naam die klopt is nog geen bewijs.** Controleer leeftijd, plaats en de namen van ouders of partner. Zoek actief naar een tweede kandidaat.
 - **Stambomen van anderen** kopiëren elkaars fouten. Status D tot een akte het bevestigt.
+- **Ook een akte kan fout zijn.** Bij een overlijden is de aangever vaak geen familie. Leg de namen van de ouders naast de doop en de akten van broers en zussen; botst het, noem beide en zeg wat je aanhoudt.
+- **Een patroniem geeft alleen de voornaam van de vader.** Maak daar geen aparte voorouder van: dat blaast de teller op zonder dat je iets weet.
 - **Vernoeming** (eerste zoon naar vaders vader) is een aanwijzing, geen bewijs.
 - **Tekstherkenning in kranten** maakt fouten in namen en cijfers.
 - **Delpher/KB** blokkeert snel: ook 26 vragen per uur gaf een "429". `zoek.py` stopt daarom bij 15 per uur, voor alle zoekers samen. Schrijf geen eigen script dat daarbuiten om gaat. Een vermelding telt pas als je de scan zag en naam plus partner, leeftijd of plaats klopt.

@@ -25,6 +25,9 @@ Bronsoorten: akten van geboorte, huwelijk en overlijden · doop-, trouw- en begr
 5. Overlijdensakte, lidmaten, memorie van successie en notaris van dezelfde persoon.
 6. Het doopboek op scan: de index mist regels en leest namen verkeerd.
 7. Onderzoek van anderen (zoek op "genealogie", achternaam en dorp). Status D tot een akte het bevestigt.
+8. Huwelijksbijlagen (na 1811): bij de trouwakte zitten vaak doopuittreksels van bruid en bruidegom en bewijzen dat ouders of grootouders dood zijn. Zo kom je vóór 1811 zonder doopboek te lezen.
+9. Lees een heel dorp. Van veel plaatsen zijn de doop- en trouwboeken overgeschreven (sites van onderzoekers, PDF's van genealogische verenigingen, studiezaal); daarin zie je alle gezinnen tegelijk, ook met een afwijkende spelling. Nummers die een huwelijk aan een doop koppelen zijn het werk van de overschrijver: status W tot de akte het zegt.
+10. Andersom. Is de achternaam zeldzaam, begin dan bij ieder die zo heet in die streek vóór die tijd, ook zonder bekende band, en werk omlaag tot je wel of niet bij je voorouder uitkomt. Gelijke naam is geen verwantschap: pas een akte legt de band.
 
 Eerst een kandidaat, dan een akte die de relatie noemt. Heb je een nieuw paar, zoek dan meteen hun ouders. Stop bij een lijn als twee rondes niets nieuws opleveren, en noteer wat je probeerde.
 
