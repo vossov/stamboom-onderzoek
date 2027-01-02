@@ -56,6 +56,16 @@ for k, p in P.items():
     if int(k) not in dubbel_nr and not p.get('levend') and (jaar(p.get('geb')) or jaar(p.get('overl'))):
         dub[(p['naam'].split(' (')[0], jaar(p.get('geb')), jaar(p.get('overl')))].append(int(k))
 
+gen2 = []
+for k, p in P.items():
+    m = int(k)
+    if m < 2 or m in dubbel_nr:
+        continue
+    kop = [P.get(str(x)) for x in (m & ~1, m | 1)]
+    boven_ = [P.get(str(x)) for x in (2 * m, 2 * m + 1)]
+    if all(kop) and all(boven_) and 2 * m not in dubbel_nr and [x['naam'] for x in kop] == [x['naam'] for x in boven_]:
+        gen2.append((m, 2 * m, kop[0]['naam'], kop[1]['naam']))
+print('Mogelijk dubbel ingevoerde generatie (paar is zijn eigen ouders):', gen2 or 'geen')
 print('Mogelijk levend in broers/zussen:', levend or 'geen')
 print('Mogelijk dubbel zonder alias (boom.py dubbel):', {k: v for k, v in dub.items() if len(v) > 1} or 'geen')
 print(len(uit), 'onwaarschijnlijke gegevens')

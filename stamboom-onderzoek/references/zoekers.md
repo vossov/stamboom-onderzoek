@@ -31,7 +31,11 @@ Zet in elke opdracht (of in dat bestand):
 - dat hij zijn resultaatbestand tussendoor wegschrijft, niet pas aan het eind. Een herstart of limiet kan een zoeker afbreken; met een bestand kun je hem hervatten of een ander verder laten gaan;
 - dat hij eerst de lijst met geweigerde sites in de werkmap leest en die aanvult zodra een site weigert. Anders komt een tweede zoeker via een andere weg op dezelfde geweigerde site;
 - dat hij niet wacht op toestemming: een toestemmingsvraag van een zoeker ziet de gebruiker soms niet. Regel downloads vooraf in het gesprek (titel en bron); wat niet geregeld is slaat de zoeker over en meldt hij;
+- teksten die op de pagina komen (`feit`, `weetje`) zijn gewone taal voor de lezer: geen "ik" of "onze", geen statusletters, niets over het zoekwerk;
+- uit een overschrijving of klapper is een vondst W, niet A;
 - een kort eindbericht: wat gevonden, wat niet, wat alleen de gebruiker kan doen.
+
+Wacht een zoeker toch op toestemming, zeg de gebruiker dan welke, en dat hij die geeft in de toestemmingsvraag van de app, niet in de chat.
 
 ## Resultaatformaat
 
@@ -49,9 +53,13 @@ Zet in elke opdracht (of in dat bestand):
   "verhalen": [{"rubriek": "Werk", "titel": "...", "tekst": "...", "personen": [8, 16],
                 "bronnen": [["https://...", "..."]], "jaar": 1874}],
   "dekking": {"militie": "gedaan: ... / niet gedaan: ..."},
+  "bevestigd": {"40": ["De doop noemt zoon en vader.", "https://...", "Doopboek, blz. 12"]},
+  "tegenspraak": ["..."],
+  "kandidaten": ["..."],
+  "documenten": [{"url": "https://...", "titel": "...", "gelezen": true}],
   "twijfel": ["..."],
   "voor_jou": ["wat alleen de gebruiker kan doen, met precieze vindplaats"]
 }
 ```
 
-`h` is het aantal broers en zussen die wel bekend zijn maar niet getoond worden omdat ze nog kunnen leven. Adressen alleen tot 1950. Na samenvoegen: verhalen wegen (`boom.py weeg`), `nakijken.py`, dan bouwen. Lees `twijfel` voordat je iets als zeker vertelt. Kijk of nieuwe vondsten botsen met wat er al staat voordat je ze samenvoegt, en meld de gebruiker alleen de samenvatting.
+`bevestigd` zet de bron erbij; de status hoog je zelf op nadat je het hebt nagekeken. `h` is het aantal broers en zussen die wel bekend zijn maar niet getoond worden omdat ze nog kunnen leven. Adressen alleen tot 1950. Na samenvoegen: verhalen wegen (`boom.py weeg`), `nakijken.py`, dan bouwen. Lees `twijfel` voordat je iets als zeker vertelt. Kijk of nieuwe vondsten botsen met wat er al staat voordat je ze samenvoegt, en meld de gebruiker alleen de samenvatting.

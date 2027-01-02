@@ -329,16 +329,79 @@ function luister(){
   document.addEventListener('pointerdown',()=>$('app').classList.add('muis'),true); document.addEventListener('keydown',()=>$('app').classList.remove('muis'),true);
 }
 /* de gekozen persoon */
-const GLOSS=[[/bouwman|bouwvrouw/i,'Bouwman of bouwvrouw is een oud woord voor boer of boerin.'],
+const GLOSS=[[/\bdiaken/i,'Een diaken zorgde in de gereformeerde kerk voor de armen.'],
+ [/\bouderling/i,'Een ouderling bestuurde de gereformeerde gemeente mee en hield toezicht op de leden.'],
+ [/\bkoster/i,'Een koster zorgde voor het kerkgebouw, vaak naast het werk als schoolmeester of voorzanger.'],
+ [/\bkommies/i,'Een kommies was een ambtenaar, vaak bij de belastingen of de douane.'],
+ [/dienstbaar/i,'Dienstbaar betekent: in dienst als knecht of meid.'],
+ [/bouwman|bouwvrouw/i,'Bouwman of bouwvrouw is een oud woord voor boer of boerin.'],
+ [/\bgezworene/i,'Een gezworene had een eed afgelegd en bestuurde een dorp of polder mee. Het was een ambt naast het gewone werk.'],
+ [/\bschepen\b/i,'Een schepen zat in de schepenbank: die bestuurde een dorp of stad, sprak recht en legde akten vast.'],
+ [/\bschout\b/i,'De schout vertegenwoordigde de heer in een dorp of stad: hij zat de rechtbank voor, handhaafde de orde en vervolgde overtreders.'],
+ [/\bschulte|scholtus/i,'Schulte of scholtus is de oostelijke naam voor schout.'],
+ [/verwalter/i,'Verwalter betekent waarnemend: iemand die een ambt tijdelijk voor een ander uitoefende.'],
+ [/baljuw/i,'De baljuw leidde namens de graaf of een heer de rechtspraak in een hele streek.'],
+ [/keurnoot/i,'Een keurnoot zat als getuige naast de schout wanneer een akte of rechtszaak werd behandeld.'],
+ [/dijkgraaf/i,'De dijkgraaf was de voorzitter van een polder- of waterschapsbestuur.'],
+ [/heemraad/i,'Een heemraad zat in het bestuur van een polder of waterschap en hield toezicht op dijken, sluizen en sloten.'],
+ [/waarsman/i,'Een waarsman was een bestuurder van een polder of waterschap.'],
+ [/waartman/i,'Wat een waartman precies deed, is niet zeker. Waarschijnlijk werkte hij in de waarden, het buitendijkse land langs de rivier.'],
+ [/buurmeester|buurtmeester/i,'Een buurmeester bestuurde een buurschap en de grond die de buren samen gebruikten, meestal een jaar lang.'],
+ [/armmeester|heilige-?geestmeester/i,'Een armmeester of heilige-geestmeester beheerde het geld en brood voor de armen.'],
+ [/kerkmeester/i,'Een kerkmeester beheerde het kerkgebouw en het geld van de kerk.'],
+ [/\bgaarder/i,'Een gaarder inde belastingen, in Holland onder meer die op trouwen en begraven.'],
+ [/collecteur/i,'Een collecteur haalde belastingen of accijnzen op.'],
+ [/ontvanger/i,'Een ontvanger inde gelden, meestal belastingen.'],
+ [/rentmeester/i,'Een rentmeester beheerde goederen en geld voor een eigenaar of de overheid.'],
+ [/\bpander/i,'Een pander was een gerechtsdienaar die onder meer beslag legde bij wie niet betaalde.'],
+ [/beziender/i,'Een beziender was een controleur die goederen nakeek, onder meer bij een tol.'],
+ [/procureur/i,'Een procureur trad bij de rechtbank op namens een partij, ongeveer zoals een advocaat.'],
+ [/pensionaris/i,'Een pensionaris was de juridisch adviseur en woordvoerder van een stad.'],
+ [/\bassessor/i,'Een assessor was bijzitter of plaatsvervanger in een bestuur of rechtbank.'],
+ [/leenman/i,'Een leenman had grond of een recht in leen van een heer, en moest dat bij elke opvolging opnieuw laten bevestigen.'],
+ [/\bknaap\b/i,'Een knaap was een man van adel die (nog) geen ridder was.'],
+ [/\bmeijer\b/i,'Een meijer pachtte en beheerde een boerderij voor de eigenaar.'],
+ [/tiendpachter/i,'Een tiendpachter huurde het recht om de tienden te innen, een tiende deel van de oogst.'],
+ [/faktoor/i,'Een faktoor deed zaken als vertegenwoordiger van een koopman.'],
  [/grutter/i,'Een grutter verkocht grutten en andere droge kruidenierswaren.'],
  [/tapper/i,'Een tapper hield een tapperij, een eenvoudig café.'],
+ [/kastelein/i,'Een kastelein hield een herberg; in de Middeleeuwen was het ook de beheerder van een kasteel.'],
  [/kuiper/i,'Een kuiper maakte en repareerde houten vaten.'],
  [/veerman/i,'Een veerman zette mensen en goederen over de rivier.'],
- [/loods/i,'Een loods bracht schepen veilig door lastig vaarwater.'],
+ [/loods\b/i,'Een loods bracht schepen veilig door lastig vaarwater.'],
+ [/busschieter/i,'Een busschieter bediende het geschut op een schip of in een vesting.'],
  [/veldwachter/i,'De veldwachter was de dorpspolitie.'],
- [/ontvanger/i,'Een ontvanger inde gelden, meestal belastingen.'],
- [/dagloner/i,'Een dagloner werkte per dag, zonder vast dienstverband.'],
- [/wachtmeester/i,'Een wachtmeester was een onderofficier, meestal bij de cavalerie.']];
+ [/dagloner|daglonerster|dagloonster|daghuurder/i,'Een dagloner werkte per dag, zonder vast dienstverband.'],
+ [/wachtmeester/i,'Een wachtmeester was een onderofficier, meestal bij de cavalerie.'],
+ [/droogscheerder/i,'Een droogscheerder schoor geweven wollen stof glad.'],
+ [/wolscheider/i,'Een wolscheider sorteerde wol op kwaliteit.'],
+ [/wolkaarder|schrobbelaar/i,'Een wolkaarder kamde ruwe wol uit voor het spinnen; een schrobbelaar deed de eerste, grove bewerking.'],
+ [/\bvlaker/i,'Een vlaker klopte wol schoon.'],
+ [/vachtbloter/i,'Een bloter haalde de wol van schapenvellen.'],
+ [/blekersknecht|bleekersknecht/i,'Een bleker legde linnen of katoen op het veld te bleken.'],
+ [/striepjeswerker/i,'Een striepjeswerker weefde waarschijnlijk gestreepte stof.'],
+ [/rokjeswever/i,'Een rokjeswever weefde waarschijnlijk stof voor rokken.'],
+ [/wieldraaier/i,'Een wieldraaier draaide het grote wiel waarmee garen of touw werd gesponnen.'],
+ [/draadtrekker/i,'Een draadtrekker trok metaal tot draad.'],
+ [/kabinetwerker/i,'Een kabinetwerker was een meubelmaker.'],
+ [/warmoezier/i,'Een warmoezier teelde groenten.'],
+ [/kremer/i,'Een kremer was een handelaar die vaak met zijn waar rondtrok.'],
+ [/kooijker/i,'Een kooiker beheerde een eendenkooi, waar wilde eenden werden gevangen.'],
+ [/olieslager/i,'Een olieslager perste olie uit zaden.'],
+ [/melkslijter/i,'Een melkslijter verkocht melk.'],
+ [/opperman/i,'Een opperman bracht stenen en specie naar de metselaar.'],
+ [/chirurgijn/i,'Een chirurgijn was een heelmeester die het vak in de praktijk leerde en vaak ook schoor.'],
+ [/vroedmeester/i,'Een vroedmeester was een mannelijke verloskundige.'],
+ [/postiljon/i,'Een postiljon reed de postwagen of bracht de post te paard.'],
+ [/\bvoerman/i,'Een voerman vervoerde goederen met paard en wagen.'],
+ [/sjouwer/i,'Een sjouwer droeg ladingen, vaak in de haven.'],
+ [/herenknecht/i,'Een herenknecht was de huisknecht van een heer.']];
+function oudeWoorden(q,r){
+  const x=D.det[r]||{}, vrij=[q.fact||''].concat((x.beroep||[]).map(a=>a[1]),(x.weetje||[]).map(a=>a[0])).join(' ')
+    .replace(/\b(de|op|zijn|twee|drie|vier|met|alle) schepen\b/gi,'');
+  const l=GLOSS.filter(g=>new RegExp(g[0].source).test(vrij)&&!g[0].test(q.job||''));
+  return l.length?'<h3>Oude woorden</h3><ul class="woorden">'+l.map(g=>`<li>${g[1]}</li>`).join('')+'</ul>':'';
+}
 const aantal=(n,een,meer)=>n+' '+(n===1?een:meer);
 const bronnen=l=>`<ul class="akt">${l.map(x=>x[0]?`<li><a href="${esc(x[0])}" target="_blank" rel="noopener">${esc(x[1])}</a></li>`:`<li class="zonder">${esc(x[1])}</li>`).join('')}</ul>`;
 const alineas=t=>t.split('\n\n').map(a=>`<p>${esc(a)}</p>`).join('');
@@ -396,6 +459,7 @@ function verder(n){
     else h+=levend(n)?'<p>Van levende familieleden staan hier alleen voorletter en achternaam.</p>':'<p>Geen data of plaats gevonden.</p>';
     if(q.fact) h+=`<p class="fact">${esc(q.fact)}</p>`;
   }
+  if(!q.ghost) h+=oudeWoorden(q,r);
   if(D.note[r]) h+=`<div class="warn">${esc(D.note[r])}</div>`;
   else if(q.st==='D') h+='<div class="warn">Overgenomen uit een stamboom van derden, niet met een akte gecontroleerd.</div>';
   else if(q.st==='W') h+='<div class="warn">Waarschijnlijk, niet met een akte bewezen.</div>';
@@ -468,15 +532,17 @@ function drawVerhalen(){
   const stand=vNiv+'/'+vTak; if(stand===vGetekend) return; vGetekend=stand;
   const r=reeks(), nr=s=>D.s.indexOf(s), tel=l=>alleVerhalen.filter(s=>(!l||s[5]===l)&&inTak(s,vTak)).length;
   $('verhalen').innerHTML=`<h2 tabindex="-1">Verhalen lezen</h2>
-   <p class="intro">Scrol naar beneden om te lezen. Van nu terug in de tijd; per periode staan de bijzondere verhalen voorop.</p>
+   <p class="intro">Tik op een titel om het verhaal te lezen. Van nu terug in de tijd; per periode staan de bijzondere verhalen voorop.</p>
    <div class="keuzes"><div role="group" aria-label="Soort verhaal" class="niveaus">${[0,3,2,1].map(l=>`<button data-niv="${l}" aria-pressed="${vNiv===l}">${l?merk(l):''}<span>${MEERV[l]}</span><small>${tel(l)}</small></button>`).join('')}</div>
    <label class="veld"><span>Familietak</span><select id="verhaaltak">${takKeuze(vTak)}</select></label></div>
-   ${r.length>3?`<details class="titels"><summary><span>Alle titels op een rij</span></summary>${r.map(s=>verhaalRij(s,over(s))).join('')}</details>`:''}`
+   `
    +(PERIODE.map(p=>p[1]).concat('Zonder jaartal').map(naam=>{
       const groep=r.filter(s=>periode(s)===naam); if(!groep.length) return '';
-      const artikel=s=>{const h=hoofd(s), q=get(h), n=jump(h); return `<article id="v${nr(s)}" style="${tk(h)}"><p class="soort">${merk(s[5])} ${NIVEAU[s[5]]}${s[9]?', '+s[9]:''}${s[10]&&s[10].length?', met foto':''}</p><h3 tabindex="-1">${esc(s[1])}</h3>
+      const artikel=s=>{const h=hoofd(s), q=get(h), n=jump(h), foto=s[10]&&s[10].length, onder=over(s);
+        return `<details class="verhaal" id="v${nr(s)}" style="${tk(h)}"><summary>${merk(s[5])}<span><b>${esc(s[1])}</b><small>${esc(onder)}${foto?', met foto':''}</small></span></summary>
+    <div class="binnen"><p class="soort">${NIVEAU[s[5]]}${s[9]?', '+s[9]:''}</p>
     <button class="over" data-n="${n}"><span><b>${esc(q.name)}</b><small>${[relation(n),years(q)].filter(Boolean).join(', ')}</small></span><i>Bekijk in de stamboom</i></button>
-    <div class="leestekst">${verhaalTekst(s,h)}</div></article>`};
+    <div class="leestekst">${verhaalTekst(s,h)}</div><button class="genlink" data-dicht>Sluit dit verhaal</button></div></details>`};
       const kort=vNiv?[]:groep.filter(s=>s[5]===1), groot=vNiv?groep:groep.filter(s=>s[5]>1);
       return `<h2 class="periode">${naam}</h2>`+groot.map(artikel).join('')
         +(kort.length?`<details class="notities"><summary><span>Korte aantekeningen uit deze tijd (${kort.length})</span></summary>${kort.map(artikel).join('')}</details>`:'');
@@ -596,7 +662,7 @@ function apply(h,terug){
   }
   const el=scroller(), doel=view==='verhalen'&&m&&$(h);
   el.scrollTop=terug?plek[idx]||0:view==='verhalen'&&!m?vPlek:0;        // Verhalen opent waar je gebleven was
-  if(!terug&&doel){const d=doel.closest('details'); if(d)d.open=true; el.scrollTop+=doel.getBoundingClientRect().top-el.getBoundingClientRect().top-66;doel.querySelector('h3').focus({preventScroll:true})}
+  if(!terug&&doel){for(let d=doel.closest('details');d;d=d.parentElement.closest('details'))d.open=true; el.scrollTop+=doel.getBoundingClientRect().top-el.getBoundingClientRect().top-66;doel.querySelector('summary').focus({preventScroll:true})}
   else if(!terug&&view==='cirkel'&&m&&m[2]&&smal()) el.scrollTo({top:$('persoonpag').offsetTop-$('rol').offsetTop-62,behavior:zacht()});
   else if(view!=='cirkel'){const k=el.querySelector('h2');if(k)k.focus({preventScroll:true})}
   knoppen();
@@ -636,6 +702,7 @@ document.addEventListener('click',e=>{
     if($('app').dataset.view==='cirkel') $('rol').scrollTo({top:0,behavior:zacht()}); else if((pad[idx-1]||'p1')===h&&idx) gaTerug(); else go(h);
     return;
   }
+  if(b=op('[data-dicht]')){const d=b.closest('details');d.open=false;d.scrollIntoView({block:'nearest'});d.querySelector('summary').focus({preventScroll:true});return}
   if(op('#naarboven')){$('lijstpag').scrollTo({top:0,behavior:zacht()});return}
   if(b=op('[data-niv]')){vNiv=+b.dataset.niv;drawVerhalen();$('lijstpag').scrollTop=0;$('verhalen').querySelector(`[data-niv="${vNiv}"]`).focus({preventScroll:true});return}
   if(b=op('[data-v]')){go('v'+b.dataset.v);return}

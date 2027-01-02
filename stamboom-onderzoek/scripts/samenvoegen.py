@@ -84,6 +84,16 @@ for v in (A.get('verhalen') or []):
     br=[[u,cap(l)] for u,l in v['bronnen'] if goed(u,l)]
     if not (pers and br): weg.append((v['titel'],'verhaal zonder bron of zonder overleden persoon uit de boom'))
     if pers and br: V.append(dict(rubriek=v['rubriek'],titel=v['titel'],tekst=v['tekst'],personen=pers,bronnen=br,**{x:v[x] for x in ('jaar','tijdlijn','stukken','beelden') if v.get(x)})); n['verhaal']+=1
+kijk=[]
+for k,r in (A.get('bevestigd') or {}).items():
+    if k not in P or P[k].get('levend') or len(r)<2: continue
+    bron(P[k],r[1],r[2] if len(r)>2 else '')
+    if P[k].get('status')=='D': kijk.append((k,P[k]['naam'],r[0]))
 S('personen',P);S('ouders_alleen_naam',K);S('huwelijken',H);S('verhalen',V);S('broers_zussen',B);S('details',D)
 print(n,'| personen',len(P),'verhalen',len(V),'| overgeslagen',len(weg))
 for w in weg[:40]: print('  ',w)
+if kijk: print('Status D, volgens de zoeker nu bevestigd (nakijken, dan boom.py zet NR status W of A):')
+for x in kijk: print('  ',x)
+for soort in ('tegenspraak','kandidaten'):
+    v=A.get(soort) or []
+    if v: print(soort.capitalize()+':'); [print('  ',json.dumps(x,ensure_ascii=False)[:300]) for x in (v.items() if isinstance(v,dict) else v)]

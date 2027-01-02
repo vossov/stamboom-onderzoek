@@ -92,6 +92,17 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 - **Stamboomsites verklappen je bezoek.** Geni toont beheerders wie een profiel bekeek. Zeg dat vooraf als het via het account van de gebruiker gaat.
 - **Downloadlinks** (ook sommige vaste links van archieven) starten ongevraagd een download. Open ze niet.
 
+## Eerst kijken of je er mag lezen
+
+Lees vóór je een site met software leest haar `robots.txt` en voorwaarden. Weert ze ClaudeBot, anthropic of AI in het algemeen, dan lees je er niet, ook niet via de browser van de gebruiker. Eind 2026 gold dat onder meer voor onsvoorgeslacht.nl en HoGenDa (voorwaarden) en voor Collectie Overijssel (`robots.txt`).
+
+Zo komt er toch iets uit:
+
+- Laat titels en links zien die de zoekmachine noemt, zodat de gebruiker ze zelf opent. Neem niets over uit de fragmenten.
+- Geef hem de precieze zoektermen. Begin met alleen de achternaam, zonder filters: veel zoekvelden zoeken de exacte woordgroep.
+- Vraag of hij de lijst met bestanden of de inhoudsopgave stuurt, en wijs aan wat de moeite waard is: eerst hele genealogieën en kwartierstaten zonder slotje.
+- Lees wat hij zelf downloadt en meestuurt, tenzij de voorwaarden ook dat verbieden.
+
 ## Sites die de gebruiker zelf moet openen
 
 - **FamilySearch**: veel gescande doopboeken, gratis account. De voorwaarden verbieden software die er gegevens verzamelt zonder schriftelijke toestemming. Laat de gebruiker de pagina openen en een schermfoto sturen; geef hem filmnummer, beeldnummer en wat hij zoekt.

@@ -85,6 +85,7 @@ Een fout in generatie 3 maakt alles daarboven fout, en de gebruiker kan dat zelf
 - Lees elk verhaal terug tegen zijn bron. Zinnen die stelliger zijn dan de bron zwak je af. Dit levert bijna altijd fouten op, dus sla het niet over.
 - Botsen twee bronnen (een adres, een datum, een tijdstip), noem dan allebei. Een sterftijd in een akte kan geschat zijn.
 - Vertel de gebruiker welke ene schakel het zwakst is en hoeveel personen eraan hangen.
+- Een controle die niets meldt, kan ook stuk zijn. Geef een nieuwe of aangepaste controle eerst een voorbeeld dat fout moet zijn.
 
 ## 5. Verhalen, bouwen en laten zien
 

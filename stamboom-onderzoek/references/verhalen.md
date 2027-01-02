@@ -37,6 +37,10 @@ Eigen familiefoto's zijn het mooist; vraag daar eerst om. Archieffoto's laten me
 4. Verklein tot ongeveer 1200 pixels breed, zet ze in `beeld/`, en vermeld maker, jaar, licentie en pagina. Bij CC BY-SA vermeld je ook dat het beeld is aangepast.
 5. Zeg in het onderschrift eerlijk wat je ziet: "Dezelfde straat, veertig jaar later" of "Of hij hier liep is niet bekend."
 
+## Oude beroepen en ambten
+
+Een gezworene, waarsman of droogscheerder zegt de lezer niets. De pagina legt oude woorden uit bij de persoon, uit de lijst `GLOSS` in `web.js`. Staat er een woord in de boom dat niet in de lijst zit, voeg het toe met één gewone zin. Weet je niet zeker wat het inhield, schrijf "waarschijnlijk".
+
 ## Bedragen van vroeger
 
 Reken elk oud bedrag om, in de verhalen én bij de persoon: gulden, daalder, stuiver, franc, mark en andere munten. Eén vergeten bedrag valt de lezer meteen op. `boom.py maak` waarschuwt voor een bedrag zonder omrekening in dezelfde zin; loop die lijst leeg.

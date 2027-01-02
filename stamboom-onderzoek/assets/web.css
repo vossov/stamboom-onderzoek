@@ -160,11 +160,7 @@ footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:16px}
 .kroon div{grid-column:1/-1;justify-self:center;display:flex;height:16px;overflow:hidden}
 .zeker li{display:flex;gap:14px;padding:8px 0;border-bottom:1px solid var(--rule)}
 .zeker em{font-style:normal;font-weight:700;width:3em;text-align:right}
-#lijstpag article{border-top:6px solid var(--tak);margin-top:44px;padding-top:18px;scroll-margin-top:66px}
-#lijstpag article>h3{border:0;margin:0;padding:0;font-size:var(--kop1);line-height:1.12;color:var(--ink);text-wrap:balance}
 #lijstpag h2.periode{margin:52px 0 0;font-size:var(--kop1);line-height:1.15;color:var(--brons)}
-#lijstpag h2.periode+article{margin-top:14px}
-.titels{border:solid var(--rule);border-width:1px 0;margin-top:18px}
 .notities{margin-top:36px;border-top:1px solid var(--rule)}
 .notities>summary{color:var(--brons)}
 @media(max-width:999px){
@@ -207,7 +203,7 @@ footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:16px}
  #app:is([data-view=verhalen],[data-view=zoek],[data-view=cijfers])>.pagina{position:static;grid-column:1/-1;justify-self:center;width:min(100%,50.4rem)}
  #app[data-view=zoek]>.pagina{width:min(100%,68.4rem)}
  .vel{padding:36px 56px 48px;max-width:none}
- .vel>h2,#persoon>h2,#lijstpag article>h3{font-size:calc(var(--kop1)*1.15)}
+ .vel>h2,#persoon>h2{font-size:calc(var(--kop1)*1.15)}
  .leestekst{max-width:37.8rem}
  .rijen{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
  .row:hover,.over:hover,.ouder:not(:disabled):hover,.chip:hover,.takken button:hover{background:#dfe4f5}
@@ -230,3 +226,15 @@ footer{margin-top:28px;border-top:1px solid var(--rule);padding-top:16px}
  #kaart .knop{min-height:48px;padding-top:2px;padding-bottom:2px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.woorden{padding-left:1.1rem;color:var(--mut)}
+.woorden li{margin-bottom:8px}
+#lijstpag .verhaal{border-left:6px solid var(--tak);border-bottom:1px solid var(--rule);scroll-margin-top:66px}
+#lijstpag h2.periode+.verhaal{margin-top:14px}
+.verhaal>summary{min-height:64px;align-items:flex-start;gap:14px;padding:12px 10px 12px 14px;font-weight:400;line-height:1.35}
+.verhaal>summary>.mk{flex:none;margin-top:.2em;width:1.35rem;height:1.35rem}
+.verhaal>summary b{display:block;font:400 var(--kop3)/1.2 FE,serif;overflow-wrap:break-word}
+.verhaal>summary small{display:block;font-size:var(--bij);color:var(--mut)}
+.verhaal>summary::after{content:'';flex:none;align-self:center;width:9px;height:9px;margin:0 6px 0 auto;border:solid var(--brons);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.verhaal[open]>summary{background:var(--zand)}
+.verhaal[open]>summary::after{content:'';transform:rotate(-135deg)}
+.verhaal>.binnen{padding:4px 2px 18px 12px}

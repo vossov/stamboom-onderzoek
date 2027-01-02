@@ -31,6 +31,25 @@ Bronsoorten: akten van geboorte, huwelijk en overlijden · doop-, trouw- en begr
 
 Eerst een kandidaat, dan een akte die de relatie noemt. Heb je een nieuw paar, zoek dan meteen hun ouders. Stop bij een lijn als twee rondes niets nieuws opleveren, en noteer wat je probeerde.
 
+## Elke naam door een zoekmachine
+
+Doe dit als de akten opdrogen. Het leverde in de praktijk nog honderden voorouders en documenten op, vooral uit stambomen van anderen (status D).
+
+- Maak een lijst van de voorouders, eerst die zonder ouders, en geef met subagents elke zoeker een eigen deel.
+- Per persoon één korte vraag: naam, plaats, jaar, zo nodig met "akte", "pdf" of "genealogie". Mensen uit hetzelfde gezin samen.
+- Zoek twee dingen: ontbrekende ouders, en stukken die je nog niet had (testament, boedel, regest, grafschrift, huis, artikel).
+- Gelijke naam is geen bewijs: eis passende plaats, jaar en partner, ouder of kind.
+
+## Documenten die veel ineens opleveren
+
+Eén bestand kan tientallen voorouders geven: een gepubliceerde kwartierstaat, een klapper of overschrijving van doop- en trouwboeken, regesten van schepenakten, leenrepertoria, volkstellingen en belastinglijsten. Zoek ze gericht, bijvoorbeeld `"achternaam" dorp filetype:pdf`, `kwartierstaat achternaam` of `repertorium lenen streek`.
+
+Vraag één keer vooraf: "Mag ik de openbare pdf's en documenten over deze voorouders downloaden en lezen?" Dat ja dekt geen inloggen, betalen, voorwaarden, mens-controles of sites die het verbieden. Lees elk document op alle namen uit de boom, niet alleen op de naam waarvoor je het opende.
+
+## Verdelen per streek
+
+Zet de voorouders zonder ouders per streek op een rij. Een zoeker die één streek krijgt, leert de archieven en bronnen daar kennen en ziet verbanden tussen takken.
+
 ## Per persoon
 
 Na de data komt het leven (en of het huis er nog staat, zie `panden.md`): sterfdatum als die ontbreekt, kranten rond geboorte, huwelijk en overlijden (ook rouwadvertenties en dankbetuigingen), beroep, adressen, bezit, dienst en oorlog. Bij een gebeurtenis die het uitzoeken waard is: zoek naam, plaats en één woord (het beroep, de straat, het schip), en kijk wie er nog meer bij betrokken was.
