@@ -6,7 +6,7 @@ Opbouw: wat gebeurde er, wat zegt de bron, wat is onzeker. Gewone taal, geen ops
 
 Drie niveaus (`boom.py weeg`): 3 bijzonder (oorlog, redding, een ramp, een verre zeereis of emigratie, een breuk in het leven), 2 verhaal, 1 aantekening (één feitje). Wees zuinig met 3, anders zegt de ster niets meer. Elk verhaal heeft één hoofdpersoon.
 
-Geen verzamelverhalen: uitleg over een naam, huis of plek hoort bij de persoon of het gezin. Over een achternaam schrijf je een korte aantekening bij de oudste voorouder die hem draagt, met hoe zeker dat is.
+Geen verzamelverhalen: uitleg over een naam, huis of plek hoort bij de persoon of het gezin. Naamherkomst zet je bij de oudste voorouder die de naam draagt, met hoe zeker dat is, en één stuk per naam. De familienamen van de acht overgrootouders van de beginpersoon krijgen een verhaal (niveau 2); over andere namen schrijf je een korte aantekening (niveau 1), tenzij de naam echt een bijzondere geschiedenis heeft. Leg het niveau vast in `verhaal_meta.json`, anders schat `boom.py` het zelf.
 
 Loop na elke ronde de feitjes bij de personen nog eens na. Verdronk iemand, voer hij naar Azië, stierf een bruidegom vóór de bruiloft, trouwde iemand opvallend jong: maak er een verhaal van. Wat alleen op een persoonskaart staat, leest bijna niemand.
 

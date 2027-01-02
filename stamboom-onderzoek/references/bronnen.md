@@ -94,7 +94,9 @@ Na een overlijden tussen ongeveer 1818 en 1927 maakte de belastingontvanger vaak
 
 ## Eerst kijken of je er mag lezen
 
-Lees vóór je een site met software leest haar `robots.txt` en voorwaarden. Weert ze ClaudeBot, anthropic of AI in het algemeen, dan lees je er niet, ook niet via de browser van de gebruiker. Eind 2026 gold dat onder meer voor onsvoorgeslacht.nl en HoGenDa (voorwaarden) en voor Collectie Overijssel (`robots.txt`).
+Lees vóór je een site met software leest haar `robots.txt` en voorwaarden. Noemt de `robots.txt` ClaudeBot, Claude of anthropic en laat ze je niet toe, of verbieden de voorwaarden AI of automatisch gebruik, dan lees je er niet, ook niet via de browser van de gebruiker. Eind 2026 gold dat onder meer voor onsvoorgeslacht.nl en HoGenDa (voorwaarden) en voor Collectie Overijssel (`robots.txt`).
+
+Alleen een uitdrukkelijk verbod telt. Kun je de `robots.txt` niet lezen of bestaat ze niet, dan is dat geen verbod, en een regel die alleen andere bots weert ook niet. Lees dan de openbare pagina's die je nodig hebt: gericht, niet een hele site. Weigert de pagina zelf (403, 429, een fout die op een weigering kan wijzen, een mens- of botcontrole, een inlog), dan stop je daar en probeer je het niet met ander gereedschap.
 
 Zo komt er toch iets uit:
 
